@@ -144,7 +144,7 @@ export default function AboutPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://wa.me/212710141872?text=multivision-iptv.com%20-%20Free%203-Hour%20Trial"
+              href="https://wa.me/212707711512?text=multivision-iptv.com%20-%20Free%203-Hour%20Trial"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-brand-500 hover:bg-brand-600 text-white font-semibold px-8 py-3.5 rounded-full text-sm transition-colors"

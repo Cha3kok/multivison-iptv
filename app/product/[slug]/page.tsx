@@ -34,7 +34,7 @@ export async function generateMetadata({
   };
 }
 
-const TRIAL_LINK = "https://wa.me/212710141872?text=multivision-iptv.com%20-%20Free%203-Hour%20Trial";
+const TRIAL_LINK = "https://wa.me/212707711512?text=multivision-iptv.com%20-%20Free%203-Hour%20Trial";
 
 const whatsIncluded = [
   "50,000+ Live Channels",
@@ -72,7 +72,7 @@ export default async function ProductPage({
   if (!product) notFound();
 
   const relatedProducts = getRelatedProducts(slug, 3);
-  const waSubscribeLink = `https://wa.me/212710141872?text=${encodeURIComponent(product.whatsappMessage)}`;
+  const waSubscribeLink = `https://wa.me/212707711512?text=${encodeURIComponent(product.whatsappMessage)}`;
 
   const productSchema = {
     "@context": "https://schema.org",
@@ -361,7 +361,7 @@ export default async function ProductPage({
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
               {relatedProducts.map((rel) => {
-                const relWaLink = `https://wa.me/212710141872?text=${encodeURIComponent(rel.whatsappMessage)}`;
+                const relWaLink = `https://wa.me/212707711512?text=${encodeURIComponent(rel.whatsappMessage)}`;
                 return (
                   <div
                     key={rel.slug}

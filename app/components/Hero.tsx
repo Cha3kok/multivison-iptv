@@ -1,7 +1,7 @@
 import { Play, Shield, Zap, Sparkles, Radio, Trophy, Film, Tv2 } from "lucide-react";
 import CountUp from "./motion/CountUp";
 
-const TRIAL_URL = "https://wa.me/212710141872?text=multivision-iptv.com%20-%20Free%203-Hour%20Trial";
+const TRIAL_URL = "https://wa.me/212707711512?text=multivision-iptv.com%20-%20Free%203-Hour%20Trial";
 
 const stats = [
   { to: 50000, suffix: "+", label: "Live channels" },

@@ -33,9 +33,9 @@ const channels = [
     title: "WhatsApp",
     description: "The fastest way to reach us. Get a response within minutes, day or night.",
     action: "Chat on WhatsApp",
-    href: "https://wa.me/212710141872?text=Hi%2C%20I%27d%20like%20some%20help%20with%20Multivision%20IPTV",
+    href: "https://wa.me/212707711512?text=Hi%2C%20I%27d%20like%20some%20help%20with%20Multivision%20IPTV",
     highlight: true,
-    detail: "+212 710-141872",
+    detail: "+212 707-711512",
   },
   {
     icon: Mail,

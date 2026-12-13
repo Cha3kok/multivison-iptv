@@ -35,7 +35,7 @@ const organizationSchema = {
     "@type": "ContactPoint",
     contactType: "customer support",
     email: "multivisonsupport@gmail.com",
-    telephone: "+212710141872",
+    telephone: "+212707711512",
     availableLanguage: "English",
     hoursAvailable: "Mo-Su 00:00-23:59",
   },

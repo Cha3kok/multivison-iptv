@@ -197,7 +197,7 @@ export default function Pricing() {
                   </ul>
 
                   <a
-                    href={`https://wa.me/212710141872?text=${encodeURIComponent(
+                    href={`https://wa.me/212707711512?text=${encodeURIComponent(
                       `multivision-iptv.com - ${plan.name} / ${devices} ${devices === 1 ? "Device" : "Devices"} - $${price.toFixed(2)}`
                     )}`}
                     target="_blank"

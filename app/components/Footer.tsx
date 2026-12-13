@@ -24,7 +24,7 @@ const links: Record<string, { label: string; href: string }[]> = {
   ],
 };
 
-const WHATSAPP = "https://wa.me/212710141872";
+const WHATSAPP = "https://wa.me/212707711512";
 const EMAIL = "multivisonsupport@gmail.com";
 
 export default function Footer() {
@@ -46,7 +46,7 @@ export default function Footer() {
             </p>
           </div>
           <a
-            href="https://wa.me/212710141872?text=multivision-iptv.com%20-%20Free%203-Hour%20Trial"
+            href="https://wa.me/212707711512?text=multivision-iptv.com%20-%20Free%203-Hour%20Trial"
             target="_blank"
             rel="noopener noreferrer"
             className="relative flex-shrink-0 bg-white text-brand-700 font-bold px-8 py-4 rounded-full shadow-xl hover:scale-105 hover:shadow-2xl transition-all"
@@ -71,7 +71,7 @@ export default function Footer() {
             </p>
             <div className="flex flex-col gap-2">
               <a
-                href="https://wa.me/212710141872?text=multivision-iptv.com%20-%20Free%203-Hour%20Trial"
+                href="https://wa.me/212707711512?text=multivision-iptv.com%20-%20Free%203-Hour%20Trial"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex w-fit bg-brand-500 hover:bg-brand-600 text-white text-xs font-semibold px-4 py-2 rounded-full transition-colors"
@@ -84,7 +84,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="text-zinc-400 hover:text-white text-xs transition-colors"
               >
-                WhatsApp: +212 710-141872
+                WhatsApp: +212 707-711512
               </a>
               <a
                 href={`mailto:${EMAIL}`}

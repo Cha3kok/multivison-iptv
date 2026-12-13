@@ -60,7 +60,7 @@ export default function FAQ() {
 
         <Reveal className="mt-10 text-center">
           <a
-            href="https://wa.me/212710141872?text=multivision-iptv.com%20-%20I%20have%20a%20question"
+            href="https://wa.me/212707711512?text=multivision-iptv.com%20-%20I%20have%20a%20question"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-sm text-brand-300 hover:text-white transition-colors"
